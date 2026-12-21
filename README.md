@@ -89,7 +89,7 @@ shown below.
 
 ### Acknowledgements
 
-Thank you to RStudio for the free hosting server used by this application, [shinyapps.io](https://www.shinyapps.io/).
+Thank you to Posit for the free hosting of this application on [Posit Connect Cloud](https://connect.posit.cloud/).
 
 
 ### References

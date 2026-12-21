@@ -1,0 +1,11 @@
+name: experimental-data-simulation
+title: experimental-data-simulation
+username: pablobernabeu
+account: pablobernabeu
+server: connect.posit.cloud
+hostUrl: https://api.connect.posit.cloud/v1
+appId: 01a299b5-1c3a-7aa0-c053-c12d05d4bfef
+appGuid:
+bundleId:
+url: https://connect.posit.cloud/pablobernabeu/content/01a299b5-1c3a-7aa0-c053-c12d05d4bfef
+version: 1

@@ -382,7 +382,7 @@ This web application was developed in [R](https://www.r-project.org/about.html){
 
 <h3>Acknowledgements</h3>
 
-Thank you to RStudio for the free hosting server used by this application, [shinyapps.io](https://www.shinyapps.io/){target='_blank'}.
+Thank you to Posit for the free hosting of this application on [Posit Connect Cloud](https://connect.posit.cloud/){target='_blank'}.
 
 <h3>References</h3>
 
